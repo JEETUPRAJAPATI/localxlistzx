@@ -55,3 +55,39 @@
 @use 'imageCroppie.scss';
 @use 'userViewProfile.scss';
 @use 'userDeleteAccount.scss';
+
+/* Global responsive fixes to prevent content overlap */
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure proper clearfix for floating elements */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Prevent content overlap on mobile devices */
+@media (max-width: 768px) {
+  /* Ensure sections have proper spacing */
+  section, .section, .content-section {
+    margin-bottom: 1.5rem;
+    clear: both;
+  }
+  
+  /* Fix Bootstrap spacing classes for mobile */
+  .mt-4 {
+    margin-top: 1.5rem !important;
+  }
+  
+  .mb-4 {
+    margin-bottom: 1.5rem !important;
+  }
+  
+  /* Ensure containers don't overflow */
+  .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

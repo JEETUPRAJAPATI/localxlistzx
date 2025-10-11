@@ -83,8 +83,8 @@ const Partners = ({ className }) => {
 
   return partners_DATA?.length == 0 ? null : (
     <div className={`home-partners-section partners ${className || ""}`}>
-      <Container fluid className="p-0">
-        <Row className="g-0">
+      <Container>
+        <Row>
           <Col>
             <h2 className="our__directory__title text-center">
               <Link href={ROUTES.partners} className="directory__link">

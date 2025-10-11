@@ -187,11 +187,49 @@
       column-count: 2 !important;
       margin-left: 1rem;
     }
+    
+    /* Fix spacing between main content and directory section on mobile */
+    .home-cnt {
+      margin-bottom: 2.5rem;
+      padding: 12px;
+    }
+    
+    /* Ensure Partners/Directory section doesn't overlap */
+    .home-partners-section {
+      margin-top: 2.5rem !important;
+      clear: both;
+    }
+    
+    /* Optimize about section spacing on mobile */
+    .about-section {
+      margin: 1.5rem 0.1rem;
+      padding: 12px;
+    }
   }
 
   @media (max-width: 480px) {
     .cities-container {
       column-count: 1 !important;
+    }
+    
+    /* Extra small mobile optimizations */
+    .pageWrapper {
+      margin-bottom: 100px;
+    }
+    
+    .home-cnt {
+      margin-bottom: 2rem;
+      padding: 10px;
+    }
+    
+    .home-partners-section {
+      margin-top: 2rem !important;
+    }
+    
+    .about-section {
+      margin: 1rem 0.05rem;
+      padding: 10px;
+      font-size: 14px;
     }
   }
 }

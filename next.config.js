@@ -7,7 +7,7 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 });
 
 module.exports = withBundleAnalyzer({
-    // Enable static export to generate 'out' folder
+    // Enable static export for complete out folder generation
     output: 'export',
     trailingSlash: true,
     

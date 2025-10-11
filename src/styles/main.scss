@@ -18,3 +18,36 @@
 .tox .tox-edit-area::before {
   border-radius: 10px !important;
 }
+
+/* Fix main content spacing to prevent overlap issues */
+.page-section {
+  margin-bottom: 2rem;
+  
+  @media (max-width: 768px) {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Ensure proper spacing between main content and directory sections */
+.content-separator {
+  margin: 2rem 0;
+  
+  @media (max-width: 768px) {
+    margin: 1.5rem 0;
+  }
+}
+
+/* Fix for Bootstrap mt-4 class on mobile */
+@media (max-width: 768px) {
+  .mt-4 {
+    margin-top: 1.5rem !important;
+  }
+}
+
+/* Ensure containers don't overflow on small screens */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

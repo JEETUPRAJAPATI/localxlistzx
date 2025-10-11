@@ -9,4 +9,4 @@ Disallow: /reset-password
 Disallow: /signup-verification
 
 # Sitemap
-Sitemap: https://nextdev.localxlist.org/sitemap.xml
+Sitemap: https://localxlist.shrawantravels.com/sitemap.xml

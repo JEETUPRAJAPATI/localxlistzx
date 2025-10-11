@@ -1,0 +1,21 @@
+{
+  "name": "localxlist-production",
+  "version": "1.0.0",
+  "description": "LocalXList Production Deployment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "restart": "pm2 restart localxlist",
+    "stop": "pm2 stop localxlist",
+    "logs": "pm2 logs localxlist"
+  },
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

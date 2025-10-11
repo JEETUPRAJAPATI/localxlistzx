@@ -15,73 +15,245 @@
 }
 
 .partners {
+  /* Make directory section match main container exactly */
+  .container {
+    max-width: calc(100vw * 0.8);
+    
+    @media screen and (max-width: 768px) {
+      max-width: calc(100vw * 0.96);
+    }
+  }
 
   /* Base styles for all screen sizes */
   .card-row {
     display: flex;
     flex-wrap: wrap;
-    margin: 0 -0.5%;
-    /* Adjusted to offset the margin on the cards */
-    justify-content: center;
-    /* Optional: centers cards in the row */
+    margin: 0;
+    gap: 10px;
+    justify-content: space-between;
   }
 
   .partner-card {
     box-sizing: border-box;
-    margin: 0.5%;
-    /* Consistent margin on all sides */
-    transition: transform 0.2s ease;
-    /* Add any additional card styling here */
+    padding: 0;
+    margin-bottom: 15px;
+    transition: none;
+    flex: 1;
+    min-width: 280px;
+    max-width: calc(25% - 8px);
   }
 
   // Media Queries
 
   /* Small devices (Mobile Phones) */
   @media (max-width: 480px) {
+    .card-row {
+      gap: 8px;
+    }
+    
     .partner-card {
       width: 100%;
-      margin: 0.5% 0;
-      /* Vertical margin only */
+      max-width: 100%;
+      min-width: auto;
+      margin-bottom: 10px;
     }
   }
 
   /* Medium devices (Portrait Tablets and Large Phones) */
   @media (min-width: 481px) and (max-width: 768px) {
+    .card-row {
+      gap: 10px;
+    }
+    
     .partner-card {
-      width: 49%;
-      /* 2 cards per row */
+      width: calc(50% - 5px);
+      max-width: calc(50% - 5px);
+      min-width: auto;
+      margin-bottom: 12px;
     }
   }
 
   /* Medium to large devices (Landscape Tablets) */
   @media (min-width: 769px) and (max-width: 992px) {
+    .card-row {
+      gap: 10px;
+    }
+    
     .partner-card {
-      width: 32.33%;
-      /* 3 cards per row */
+      width: calc(33.33% - 7px);
+      max-width: calc(33.33% - 7px);
+      min-width: auto;
+      margin-bottom: 15px;
     }
   }
 
   /* Large devices (Desktops and Laptops) */
   @media (min-width: 993px) and (max-width: 1200px) {
+    .card-row {
+      gap: 10px;
+    }
+    
     .partner-card {
-      width: 24%;
-      /* 4 cards per row */
+      width: calc(25% - 8px);
+      max-width: calc(25% - 8px);
+      min-width: 200px;
+      margin-bottom: 15px;
     }
   }
 
   /* Extra large devices (Widescreen desktops) */
   @media (min-width: 1201px) and (max-width: 1440px) {
+    .card-row {
+      gap: 12px;
+    }
+    
     .partner-card {
-      width: 19%;
-      /* 5 cards per row */
+      width: calc(25% - 9px);
+      max-width: calc(25% - 9px);
+      min-width: 250px;
+      margin-bottom: 15px;
     }
   }
 
   /* Ultra large devices (Full HD and above) */
   @media (min-width: 1441px) {
+    .card-row {
+      gap: 15px;
+    }
+    
     .partner-card {
-      width: 19%;
-      /* 6 cards per row */
+      width: calc(25% - 12px);
+      max-width: calc(25% - 12px);
+      min-width: 280px;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+/* Fix for responsive spacing and overlap issues */
+.home-partners-section {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  
+  /* Ensure proper spacing from content above */
+  &.mt-4 {
+    margin-top: 2.5rem !important;
+  }
+
+  /* Ensure directory container matches main content container width exactly */
+  .container {
+    max-width: calc(100vw * 0.8);
+    
+    @media screen and (max-width: 768px) {
+      max-width: calc(100vw * 0.96);
+    }
+  }
+
+  /* Mobile specific fixes */
+  @media (max-width: 768px) {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+    
+    &.mt-4 {
+      margin-top: 3rem !important;
+    }
+    
+    /* Fix title spacing on mobile */
+    .our__directory__title {
+      font-size: 26px;
+      margin-bottom: 2rem;
+      text-align: center;
+      padding: 0 15px;
+      font-weight: bold;
+    }
+    
+    /* Better card styling on mobile */
+    .partner-card {
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      overflow: hidden;
+      
+      .card-header {
+        padding: 12px;
+        font-size: 12px;
+      }
+      
+      .card-body {
+        padding: 10px;
+        min-height: 180px;
+      }
+    }
+  }
+
+  /* Extra small mobile devices */
+  @media (max-width: 480px) {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    
+    &.mt-4 {
+      margin-top: 2.5rem !important;
+    }
+    
+    .our__directory__title {
+      font-size: 24px;
+      margin-bottom: 1.5rem;
+      padding: 0 10px;
+    }
+    
+    .partner-card {
+      .card-body {
+        min-height: 160px;
+      }
+    }
+  }
+
+  /* Tablet fixes */
+  @media (min-width: 769px) and (max-width: 1024px) {
+    margin-top: 2rem;
+    
+    .our__directory__title {
+      font-size: 28px;
+    }
+  }
+
+  /* Desktop specific spacing and card sizing */
+  @media (min-width: 1025px) {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    
+    /* Optimize card appearance for better spacing */
+    .partner-card {
+      .card-header {
+        padding: 15px;
+        font-size: 13px;
+        font-weight: bold;
+        /* Better header spacing */
+      }
+      
+      .card-body {
+        padding: 12px;
+        min-height: 220px;
+        /* Ensure consistent and adequate card height */
+      }
+      
+      /* Add subtle card elevation */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+    }
+    
+    /* Better title spacing for desktop */
+    .our__directory__title {
+      font-size: 34px;
+      margin-bottom: 3rem;
+      font-weight: bold;
+      letter-spacing: 1px;
     }
   }
 }

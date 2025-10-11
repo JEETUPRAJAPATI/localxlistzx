@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://localxlist.net/sitemap.xml
+Sitemap: https://localxlist.net/sitemap-posts.xml
+Sitemap: https://localxlist.net/sitemap-pages.xml
+Sitemap: https://localxlist.net/sitemap-categories.xml
+Sitemap: https://localxlist.net/sitemap-partners.xml
+
+# Disallow admin and private areas
+Disallow: /user-panel/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+# Allow important pages
+Allow: /
+Allow: /about-us
+Allow: /contact-us
+Allow: /partners
+Allow: /site-links

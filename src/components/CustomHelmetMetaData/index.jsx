@@ -33,7 +33,7 @@ const HelmetMetadata = () => {
       <link rel='canonical' href='https://localxlist.net/' />
       <link
         rel='icon'
-        href='https://api.localxlist.net/uploads/backend/images/settings/favicon_15938438840.png'
+        href='https://apilocalxlist.shrawantravels.com/uploads/backend/images/settings/favicon_15938438840.png'
       />
 
       {/* Open Graph (Facebook) Meta Tags */}
@@ -49,7 +49,7 @@ const HelmetMetadata = () => {
       />
       <meta
         property='og:image'
-        content='https://api.localxlist.net/uploads/backend/images/settings/header_logo_15854785210.png'
+        content='https://apilocalxlist.shrawantravels.com/uploads/backend/images/settings/header_logo_15854785210.png'
       />
       <meta property='og:image:height' content='377' />
       <meta property='og:url' content='https://localxlist.net/' />
@@ -69,7 +69,7 @@ const HelmetMetadata = () => {
       />
       <meta
         name='twitter:image'
-        content='https://api.localxlist.net/uploads/backend/images/settings/header_logo_15854785210.png'
+        content='https://apilocalxlist.shrawantravels.com/uploads/backend/images/settings/header_logo_15854785210.png'
       />
       <meta name='twitter:url' content='https://localxlist.net/' />
 
